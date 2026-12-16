@@ -1,0 +1,95 @@
+[
+  {
+    "id": "espada-magica-1",
+    "name": "Espada +1",
+    "description": "+1 al ataque y al daño.",
+    "appliesTo": [
+      "attack",
+      "damage"
+    ],
+    "duration": "permanent",
+    "flatBonus": 1
+  },
+  {
+    "id": "botas-veloces",
+    "name": "Botas veloces",
+    "description": "+3 a la iniciativa.",
+    "appliesTo": [
+      "initiative"
+    ],
+    "duration": "permanent",
+    "flatBonus": 3
+  },
+  {
+    "id": "bendicion",
+    "name": "Bendición",
+    "description": "Suma 1d4 a tus tiradas de ataque durante el combate.",
+    "appliesTo": [
+      "attack"
+    ],
+    "duration": "combat",
+    "bonusDice": {
+      "dice": 1,
+      "sides": 4,
+      "bonus": 0
+    }
+  },
+  {
+    "id": "furia",
+    "name": "Furia",
+    "description": "+2 al daño durante el combate.",
+    "appliesTo": [
+      "damage"
+    ],
+    "duration": "combat",
+    "flatBonus": 2
+  },
+  {
+    "id": "ataque-temerario",
+    "name": "Ataque temerario",
+    "description": "Ventaja en tus tiradas de ataque.",
+    "appliesTo": [
+      "attack"
+    ],
+    "duration": "combat",
+    "mode": "advantage"
+  },
+  {
+    "id": "inspiracion-barda",
+    "name": "Inspiración bárdica",
+    "description": "Suma 1d6 a una tirada de ataque.",
+    "appliesTo": [
+      "attack"
+    ],
+    "duration": "oneRoll",
+    "bonusDice": {
+      "dice": 1,
+      "sides": 6,
+      "bonus": 0
+    }
+  },
+  {
+    "id": "ataque-furtivo",
+    "name": "Ataque furtivo",
+    "description": "Suma 2d6 de daño extra en un golpe.",
+    "appliesTo": [
+      "damage"
+    ],
+    "duration": "oneRoll",
+    "bonusDice": {
+      "dice": 2,
+      "sides": 6,
+      "bonus": 0
+    }
+  },
+  {
+    "id": "maldicion-torpeza",
+    "name": "Maldición de torpeza",
+    "description": "Desventaja en tus tiradas de ataque.",
+    "appliesTo": [
+      "attack"
+    ],
+    "duration": "combat",
+    "mode": "disadvantage"
+  }
+]

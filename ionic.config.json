@@ -1,0 +1,7 @@
+{
+  "name": "gamelite",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

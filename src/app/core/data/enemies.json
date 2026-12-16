@@ -1,0 +1,90 @@
+[
+  {
+    "id": "goblin",
+    "name": "Goblin",
+    "creatureType": "humanoide",
+    "tier": 1,
+    "maxHp": 7,
+    "baseDamage": 1,
+    "attackDie": "d3",
+    "defenseDie": "d3",
+    "xpReward": 50
+  },
+  {
+    "id": "lobo",
+    "name": "Lobo",
+    "creatureType": "bestia",
+    "tier": 1,
+    "maxHp": 11,
+    "baseDamage": 1,
+    "attackDie": "d6",
+    "defenseDie": "d3",
+    "xpReward": 50
+  },
+  {
+    "id": "lobo_jefe",
+    "name": "Wargo",
+    "creatureType": "bestia",
+    "tier": 3,
+    "maxHp": 40,
+    "baseDamage": 3,
+    "attackDie": "boss-d12",
+    "defenseDie": "d6",
+    "xpReward": 300
+  },
+  {
+    "id": "esqueleto",
+    "name": "Esqueleto",
+    "creatureType": "no-muerto",
+    "tier": 1,
+    "maxHp": 13,
+    "baseDamage": 0,
+    "attackDie": "d3",
+    "defenseDie": "d6",
+    "xpReward": 25
+  },
+  {
+    "id": "orco",
+    "name": "Orco",
+    "creatureType": "humanoide",
+    "tier": 2,
+    "maxHp": 15,
+    "baseDamage": 2,
+    "attackDie": "d6",
+    "defenseDie": "d6",
+    "xpReward": 100
+  },
+  {
+    "id": "osgo",
+    "name": "Osgo",
+    "creatureType": "humanoide",
+    "tier": 2,
+    "maxHp": 27,
+    "baseDamage": 2,
+    "attackDie": "d6",
+    "defenseDie": "d6",
+    "xpReward": 200
+  },
+  {
+    "id": "ogro",
+    "name": "Ogro",
+    "creatureType": "gigante",
+    "tier": 4,
+    "maxHp": 70,
+    "baseDamage": 4,
+    "attackDie": "boss-d20",
+    "defenseDie": "boss-d12",
+    "xpReward": 1000
+  },
+  {
+    "id": "dragon-rojo-cria",
+    "name": "Cría de dragón rojo",
+    "creatureType": "dragón",
+    "tier": 3,
+    "maxHp": 75,
+    "baseDamage": 3,
+    "attackDie": "boss-d12",
+    "defenseDie": "d12",
+    "xpReward": 450
+  }
+]
